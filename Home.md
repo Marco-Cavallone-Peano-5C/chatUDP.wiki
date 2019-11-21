@@ -1,7 +1,8 @@
-# **Teoria sulla chat**
+# **Funzionamento Client-Server**
 ## LATO SERVER
 ***
-Il server rimane sempre in ascolto, come nell'esempio del client e del server; un cambiamento importante è il funzionamento generale del server: un client invia un qualsiasi messaggio e il server si occupa di inoltrarlo a tutti i client connessi in quella stessa chat.
+Il server è un dispositivo che rimane sempre in ascolto, ed ha il compito di ospitare un processo. Il processo ha sempre una porta, questo perchè un server può offrire più di un servizio, quindi ha bisogno di avere un identificativo del servizio, detto appunto porta.
+![Server](http://i.imgur.com/X2Damfbg.png)
 ***
 ## LATO CLIENT
 Il client, a differenza del server, riceve modifiche più significative: come il server, anche ora il client rimane sempre in ascolto, nell'eventualità di ricevere pacchetti. Infatti, ora il client dopo che ha ricevuto un qualsiasi pacchetto non chiude subito la connessione, ma resta sempre in attesa.
