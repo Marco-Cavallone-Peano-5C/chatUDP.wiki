@@ -8,7 +8,7 @@ Il server è un dispositivo che rimane sempre in ascolto, ed ha il compito di os
 Il client è un qualsiasi dispositivo che inoltra richieste al server. Il client si identifica in un server grazie al suo indirizzo IP + la porta che corrisponde al servizio desiderato. In Java per implementare il Client si usa la classe _Socket_.
 ![Server](http://i.imgur.com/X2Damfbg.png)
 ***
-Per garantire il funzionamento tra il client e il server, quest'ultimi devono avere un modello chiamato _Architettura Client-Server_. Nella vita quotidiana questo avviene molte volte: infatti, e reti locali aziendali (LAN), la rete Internet, i sistemi informatici e i sistemi operativi sono organizzati sotto forma di una tipica architettura client-server per la fruizione dei rispettivi servizi.
+Per garantire il funzionamento tra il client e il server, quest'ultimi devono avere un modello chiamato _Architettura Client-Server_. Nella vita quotidiana questo avviene molte volte: infatti, reti locali aziendali (LAN), la rete Internet, i sistemi informatici e i sistemi operativi sono organizzati sotto forma di una tipica architettura client-server per la fruizione dei rispettivi servizi.
 ![Client-Server](http://i.imgur.com/fSqYSjI.png)
 ## Tabella Riassuntiva
 ![ServerUDP](https://i.imgur.com/Aw8h94I.jpg)
