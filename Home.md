@@ -11,5 +11,8 @@ Il client è un qualsiasi dispositivo che inoltra richieste al server. Il client
 ## Architettura Client-Server
 Per garantire il funzionamento tra il client e il server, quest'ultimi devono avere un modello chiamato _Architettura Client-Server_. Nella vita quotidiana questo avviene molte volte: infatti, reti locali aziendali (LAN), la rete Internet, i sistemi informatici e i sistemi operativi sono organizzati sotto forma di una tipica architettura client-server per la fruizione dei rispettivi servizi.
 ![Client-Server](http://i.imgur.com/fSqYSjI.png)
+***
+## Protocollo TCP
+Per implementare l'Architettura Client-Server in java, esiste una libreria chiamata java.net che consente l'utilizzo di diversi oggetti, come java.net.Socket e java.net.ServerSocket. 
 ## Tabella Riassuntiva
 ![ServerUDP](https://i.imgur.com/Aw8h94I.jpg)
