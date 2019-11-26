@@ -20,5 +20,11 @@ java.net.Socket viene implementato in java per costruire una classe che simula u
 Ecco un esempio:
 
 ![ServerUDP](http://i.imgur.com/5VrED98.png)
+
+java.net.ServerSocket viene implementato in java per costruire una classe che simula un server. Il costruttore è composto solamente dalla porta. 
+
+Ecco un esempio:
+
+![ServerUDP](http://i.imgur.com/8psfLlj.png)
 ## Tabella Riassuntiva
 ![ServerUDP](https://i.imgur.com/Aw8h94I.jpg)
