@@ -1,4 +1,4 @@
-# **Funzionamento Client-Server **
+# **Funzionamento Client-Server**
 ## LATO SERVER
 ***
 Il server è un dispositivo che rimane sempre in ascolto, ed ha il compito di ospitare un processo. Il processo ha sempre una porta, questo perchè un server può offrire più di un servizio, quindi ha bisogno di avere un identificativo del servizio, detto appunto porta. In Java per implementare il server si usa la classe _ServerSocket_.
