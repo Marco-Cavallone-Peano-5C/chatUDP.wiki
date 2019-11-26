@@ -55,6 +55,11 @@ Il _DatagramSocket_, come citato in precedenza, ci permette di usare una conness
 In questa maniera viene creato un socket ad una porta prestabilita (5555), perchè è stata passata come parametro.
 
 ***
+# DatagramPacket
+
+
+
+***
 # **Funzionamento della chatUDP**
 
 A differenza dell'architettura client-server, il client riceve modifiche più sostanziali. Infatti il ClientEcho dopo l'invio del messaggio non rimaneva più in ascolto mentre il Client della Chat rimane sempre in ascolto anche se non invia nulla perché può ricevere altri messaggi.
