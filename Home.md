@@ -17,5 +17,6 @@ Per implementare l'Architettura Client-Server (TCP) in java, esiste una libreria
 java.net.Socket viene implementato in java per costruire una classe che simula un client. Il costruttore è composto da indirizzo IP + porta.
 
 Ecco un esempio:
+![ServerUDP](http://i.imgur.com/5VrED98.png)
 ## Tabella Riassuntiva
 ![ServerUDP](https://i.imgur.com/Aw8h94I.jpg)
