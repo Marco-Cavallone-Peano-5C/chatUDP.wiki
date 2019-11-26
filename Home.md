@@ -15,6 +15,7 @@ Per garantire il funzionamento tra il client e il server, quest'ultimi devono av
 ## Protocollo TCP
 Per implementare l'Architettura Client-Server (TCP) in java, esiste una libreria chiamata java.net che consente l'utilizzo di diversi oggetti, come java.net.Socket e java.net.ServerSocket. 
 java.net.Socket viene implementato in java per costruire una classe che simula un client. Il costruttore è composto da indirizzo IP + porta.
+
 Ecco un esempio:
 ## Tabella Riassuntiva
 ![ServerUDP](https://i.imgur.com/Aw8h94I.jpg)
