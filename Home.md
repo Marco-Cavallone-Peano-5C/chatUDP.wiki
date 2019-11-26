@@ -61,6 +61,8 @@ Il _DatagramPacket_, come citato precedentemente, permette di creare pacchetti d
 
 `byte[] buffer = new byte[100];`
 
+Creo prima un buffer di dimensione pari a 100 byte.
+
 `DatagramPacket packet = new DatagramPacket(buffer, buffer.length);`
 
 ***
