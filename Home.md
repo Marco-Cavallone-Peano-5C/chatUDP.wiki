@@ -65,6 +65,8 @@ Creo prima un buffer di dimensione pari a 100 byte.
 
 `DatagramPacket packet = new DatagramPacket(buffer, buffer.length);`
 
+Creo un pacchetto capace di ricevere.
+
 ***
 # **Funzionamento della chatUDP**
 
