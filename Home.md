@@ -50,6 +50,5 @@ Il server manda al client un eventuale risposta. La comunicazione è quindi, cos
 
 
 
-
 ## Tabella Riassuntiva
 ![ServerUDP](https://i.imgur.com/Aw8h94I.jpg)
