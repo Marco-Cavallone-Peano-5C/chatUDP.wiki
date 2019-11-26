@@ -48,7 +48,9 @@ Il server manda al client un eventuale risposta. La comunicazione è quindi, cos
 ***
 
 Il _DatagramSocket_, come citato in precedenza, ci permette di usare una connessione "Connection-less" per mandare e ricevere pachetti. In Java, ciò si traduce usando l'oggetto DatagramSocket, che si implementa in questa maniera:
+
 `DatagramSocket socket = new DatagramSocket(5555);`
+
 In questa maniera viene creato un socket ad una porta prestabilita (5555), perchè è stata passata come parametro.
 
 ***
