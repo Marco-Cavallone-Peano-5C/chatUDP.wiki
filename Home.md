@@ -31,7 +31,7 @@ Per garantire la comunicazione tra un client e server si può anche fare uso del
 
 La **chatUDP** è basata sul protocollo UDP, un protocollo a livello di trasporto che garantisce comunicazioni a bassa latenza (ideali per videochat, ad esempio), a discapito dell'affidabilità dei dati. Non esiste, infatti, controllo di flusso (ordinamento dei datagrammi e controllo degli errori).
 
-Ci sono diversi step per creare la chatUDP:
+Ci sono diversi step per creare una connessione UDP:
 
 ### **#1 – Creazione dei socket**
 
