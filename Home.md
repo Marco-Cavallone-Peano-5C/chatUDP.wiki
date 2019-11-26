@@ -13,7 +13,7 @@ Per garantire il funzionamento tra il client e il server, quest'ultimi devono av
 ![Client-Server](http://i.imgur.com/fSqYSjI.png)
 ***
 ## Protocollo TCP
-Per implementare l'Architettura Client-Server (TCP) in java, esiste una libreria chiamata java.net che consente l'utilizzo di diversi oggetti, come java.net.Socket e java.net.ServerSocket. 
+Per implementare l'Architettura Client-Server (TCP) in java, esiste una libreria chiamata _java.net_ che consente l'utilizzo di diversi oggetti, come _java.net.Socket_ e _java.net.ServerSocket_.
 java.net.Socket viene implementato in java per costruire una classe che simula un client. Il costruttore è composto da indirizzo IP + porta.
 
 Ecco un esempio:
