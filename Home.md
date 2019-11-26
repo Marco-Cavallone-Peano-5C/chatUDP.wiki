@@ -29,7 +29,9 @@ Ecco un esempio:
 ## Protocollo UDP
 Per garantire la comunicazione tra un client e server si può anche fare uso del protocollo UDP. L'utilizzo del protocollo UDP è implementato diversamente in java rispetto al protocollo TCP. La libreria è sempre la stessa, ovvero _java.net_, ma ha degli oggetti diversi.
 
-java.net.DatagramSocket è un oggetto che consente
+La chatUDP è basata sul protocollo UDP, un protocollo a livello di trasporto che garantisce comunicazioni a bassa latenza (ideali per videochat, ad esempio), a discapito dell'affidabilità dei dati. Non esiste, infatti, controllo di flusso (ordinamento dei datagrammi e controllo degli errori).
+
+
 
 
 ## Tabella Riassuntiva
