@@ -60,6 +60,7 @@ In questa maniera viene creato un socket ad una porta prestabilita (5555), perch
 Il _DatagramPacket_, come citato precedentemente, permette di creare pacchetti da inviare/ricevere tramite un _DatagramSocket_. Un _DatagramPacket_ contiene un buffer di byte(contenente i dati), l'InetAddress (l'indirizzo IP) e la porta del mittente/destinatario.
 
 `byte[] buffer = new byte[100];
+
 DatagramPacket packet = new DatagramPacket(buffer, buffer.length);`
 
 ***
