@@ -48,7 +48,7 @@ Il server manda al client un eventuale risposta. La comunicazione è quindi, cos
 ***
 # **Funzionamento della chatUDP**
 
-
+A differenza dell'architettura client-server, il client rimane sempre in ascolto.
 
 ## Tabella Riassuntiva
 ![ServerUDP](https://i.imgur.com/Aw8h94I.jpg)
