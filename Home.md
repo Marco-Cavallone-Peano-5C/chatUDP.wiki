@@ -27,7 +27,7 @@ Ecco un esempio:
 
 ![ServerUDP](http://i.imgur.com/8psfLlj.png)
 ## Protocollo UDP
-Per garantire la comunicazione tra un client e server si può anche fare uso del protocollo UDP. L'utilizzo del protocollo UDP è implementato diversamente in java rispetto al protocollo TCP. La libreria è sempre la stessa, ovvero _java.net_, ma ha degli oggetti diversi.
+Per garantire la comunicazione tra un client e server si può anche fare uso del protocollo UDP. L'utilizzo del protocollo UDP è implementato diversamente in java rispetto al protocollo TCP. La libreria è sempre la stessa, ovvero _java.net_, ma ha degli oggetti diversi (_java.net.datagramPacket_, _java.net.datagramSocket_).
 
 La **chatUDP** è basata sul protocollo UDP, un protocollo a livello di trasporto che garantisce comunicazioni a bassa latenza (ideali per videochat, ad esempio), a discapito dell'affidabilità dei dati. Non esiste, infatti, controllo di flusso (ordinamento dei datagrammi e controllo degli errori).
 
@@ -44,6 +44,10 @@ Il client invia direttamente i datagrammi al server. Anche in questo caso vale q
 ### **#3 – Risposta del server**
 
 Il server manda al client un eventuale risposta. La comunicazione è quindi, costituita da un loop che dura finchè ci sono dati da inviare e, ovviamente, finchè gli host sono raggiungibili.
+
+***
+
+Il DatagramSocket, come citato in precedenza, ci permette di usare una connessione "Connection-less" per mandare e ricevere pachetti
 
 ***
 # **Funzionamento della chatUDP**
