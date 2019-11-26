@@ -35,7 +35,7 @@ Ci sono diversi step per creare la chatUDP:
 
 ### **#1 – Creazione dei socket**
 
-Come nel tipo precedente, client e server creano i loro rispettivi socket, e il server lo pone in ascolto su una porta. Il socket del server, stavolta, non ha bisogno di una coda, in quanto i dati in entrata e in uscita non devono essere circoscritti all'interno di una connessione, quindi la comunicazione con diversi client si svolte sulla stessa interfaccia.
+Il client e il server creano i loro rispettivi socket, e il server lo pone in ascolto su una porta. Il socket del server, stavolta, non ha bisogno di una coda, in quanto i dati in entrata e in uscita non devono essere circoscritti all'interno di una connessione, quindi la comunicazione con diversi client si svolge sulla stessa interfaccia.
 
 ### **#2 – Invio dei dati**
 
