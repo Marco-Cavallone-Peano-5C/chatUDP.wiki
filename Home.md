@@ -46,7 +46,7 @@ Il client invia direttamente i datagrammi al server. Anche in questo caso vale q
 Il server manda al client un eventuale risposta. La comunicazione è quindi, costituita da un loop che dura finchè ci sono dati da inviare e, ovviamente, finchè gli host sono raggiungibili.
 
 ***
-**Funzionamento della chatUDP**
+# **Funzionamento della chatUDP**
 
 
 
