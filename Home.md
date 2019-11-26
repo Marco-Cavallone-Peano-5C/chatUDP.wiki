@@ -26,5 +26,11 @@ _java.net.ServerSocket_ viene implementato in java per costruire una classe che 
 Ecco un esempio:
 
 ![ServerUDP](http://i.imgur.com/8psfLlj.png)
+## Protocollo UDP
+Per garantire la comunicazione tra un client e server si può anche fare uso del protocollo UDP. L'utilizzo del protocollo UDP è implementato diversamente in java rispetto al protocollo TCP. La libreria è sempre la stessa, ovvero _java.net_, ma ha degli oggetti diversi.
+
+java.net.DatagramSocket è un oggetto che consente
+
+
 ## Tabella Riassuntiva
 ![ServerUDP](https://i.imgur.com/Aw8h94I.jpg)
