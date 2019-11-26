@@ -48,7 +48,7 @@ Il server manda al client un eventuale risposta. La comunicazione è quindi, cos
 ***
 # DatagramSocket
 
-Il _DatagramSocket_, come citato in precedenza, ci permette di usare una connessione "Connection-less" per mandare e ricevere pachetti. In Java, ciò si traduce usando l'oggetto DatagramSocket, che si implementa in questa maniera:
+Il _DatagramSocket_, come citato in precedenza, ci permette di usare una connessione "Connection-less" per mandare e ricevere pachetti. In Java, ciò si traduce usando l'oggetto _DatagramSocket_, che si implementa in questa maniera:
 
 `DatagramSocket socket = new DatagramSocket(5555);`
 
@@ -57,7 +57,7 @@ In questa maniera viene creato un socket ad una porta prestabilita (5555), perch
 ***
 # DatagramPacket
 
-
+Il _DatagramPacket_, come citato precedentemente, permette di creare pacchetti da inviare/ricevere tramite un _DatagramSocket_. Un _DatagramPacket_ contiene un buffer di byte(contenente i dati), l'InetAddress (l'indirizzo IP) e la porta del mittente/destinatario.
 
 ***
 # **Funzionamento della chatUDP**
