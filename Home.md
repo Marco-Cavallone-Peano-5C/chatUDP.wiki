@@ -21,7 +21,7 @@ Ecco un esempio:
 
 ![ServerUDP](http://i.imgur.com/5VrED98.png)
 
-java.net.ServerSocket viene implementato in java per costruire una classe che simula un server. Il costruttore è composto solamente dalla porta. 
+_java.net.ServerSocket_ viene implementato in java per costruire una classe che simula un server. Il costruttore è composto solamente dalla porta. 
 
 Ecco un esempio:
 
