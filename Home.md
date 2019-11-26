@@ -70,7 +70,7 @@ Creo un pacchetto capace di ricevere.
 ***
 # **Funzionamento della chatUDP**
 
-A differenza dell'architettura client-server, il client riceve modifiche più sostanziali. Infatti il ClientEcho dopo l'invio del messaggio non rimaneva più in ascolto mentre il Client della Chat rimane sempre in ascolto anche se non invia nulla perché può ricevere altri messaggi. Partendo dal progetto fornito dal professore, ho aggiunto una stringa contenente l'username.
+A differenza dell'architettura client-server, > il client riceve modifiche più sostanziali. Infatti il ClientEcho dopo l'invio del messaggio non rimaneva più in ascolto mentre il Client della Chat rimane sempre in ascolto anche se non invia nulla perché può ricevere altri messaggi. Partendo dal progetto fornito dal professore, ho aggiunto una stringa contenente l'username.
 
 
 ## Tabella Riassuntiva
