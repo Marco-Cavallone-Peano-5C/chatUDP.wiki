@@ -46,6 +46,7 @@ Il client invia direttamente i datagrammi al server. Anche in questo caso vale q
 Il server manda al client un eventuale risposta. La comunicazione è quindi, costituita da un loop che dura finchè ci sono dati da inviare e, ovviamente, finchè gli host sono raggiungibili.
 
 ***
+# DatagramSocket
 
 Il _DatagramSocket_, come citato in precedenza, ci permette di usare una connessione "Connection-less" per mandare e ricevere pachetti. In Java, ciò si traduce usando l'oggetto DatagramSocket, che si implementa in questa maniera:
 
