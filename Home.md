@@ -80,5 +80,9 @@ A differenza dell'architettura client-server, il client riceve modifiche più so
 
 ![UsernameChatUDP](http://i.imgur.com/bwlfpXT.png)
 
+Successivamente ho creato una interfaccia grafica che va a sostituire la console dell'IDE.
+
+![UsernameGUI](http://i.imgur.com/2qKS858.png)
+
 ## Tabella Riassuntiva
 ![ServerUDP](https://i.imgur.com/Aw8h94I.jpg)
