@@ -54,6 +54,12 @@ Il _DatagramSocket_, come citato in precedenza, ci permette di usare una conness
 
 In questa maniera viene creato un socket ad una porta prestabilita (5555), perchè è stata passata come parametro.
 
+Posso inoltre generare una porta casuale in questo seguente modo: 
+
+`DatagramSocket socket = new DatagramSocket();`
+
+Lasciando il costruttore vuoto, il sistema operativo si occuperà automaticamente di assegnare la porta casusale, come già detto in precedenza.
+
 ***
 # DatagramPacket
 
