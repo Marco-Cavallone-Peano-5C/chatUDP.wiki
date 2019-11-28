@@ -84,5 +84,7 @@ Successivamente ho creato una interfaccia grafica che va a sostituire la console
 
 ![UsernameGUI](http://i.imgur.com/2qKS858.png)
 
+
+
 ## Tabella Riassuntiva
 ![ServerUDP](https://i.imgur.com/Aw8h94I.jpg)
