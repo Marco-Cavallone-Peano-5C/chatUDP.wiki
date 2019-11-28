@@ -33,15 +33,15 @@ La **chatUDP** è basata sul protocollo UDP, un protocollo a livello di trasport
 
 Ci sono diversi step per creare una connessione UDP:
 
-### **#1 – Creazione dei socket**
+1. ### **Creazione dei socket**
 
 Il client e il server creano i loro rispettivi socket, e il server lo pone in ascolto su una porta. Il socket del server, stavolta, non ha bisogno di una coda, in quanto i dati in entrata e in uscita non devono essere circoscritti all'interno di una connessione, quindi la comunicazione con diversi client si svolge sulla stessa interfaccia.
 
-### **#2 – Invio dei dati**
+2. ### **Invio dei dati**
 
 Il client invia direttamente i datagrammi al server. Anche in questo caso vale quanto detto in precedenza riguardo i numeri di porta.
 
-### **#3 – Risposta del server**
+3. ### **Risposta del server**
 
 Il server manda al client un eventuale risposta. La comunicazione è quindi, costituita da un loop che dura finchè ci sono dati da inviare e, ovviamente, finchè gli host sono raggiungibili.
 
