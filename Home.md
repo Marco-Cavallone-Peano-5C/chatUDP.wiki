@@ -86,5 +86,5 @@ Successivamente ho creato una interfaccia grafica che va a sostituire la console
 
 
 
-## Tabella Riassuntiva
+## Tabella Riassuntiva Funzionamento
 ![ServerUDP](https://i.imgur.com/Aw8h94I.jpg)
